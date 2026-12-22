@@ -1,0 +1,11 @@
+node_modules/
+.svelte-kit/
+.vercel/
+dist/
+playwright-report/
+test-results/
+coverage/
+.env
+.env.*
+!.env.example
+.DS_Store
