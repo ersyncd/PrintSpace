@@ -25,3 +25,7 @@ pnpm build
 ```
 
 Jaga token permanen Blob serta PIN di environment server. Gunakan `.env.example` untuk mendokumentasikan variabel dan simpan nilai lokal di `.env.local` yang diabaikan Git. Pertahankan unggah langsung ke Blob dengan token terbatas dan retensi 30 hari. Operasi tulis pada build memerlukan aturan Vercel Firewall `printspace-write`. Laporkan integrasi live hanya setelah diuji dengan store dan deployment nyata. Perubahan akun, deploy, DNS, commit, dan push memerlukan izin pengguna.
+
+## Debugging Brave
+
+Periksa apakah sesi debugging masih aktif sebelum meminta izin. Gunakan ulang koneksi yang sama untuk seluruh pekerjaan browser, termasuk saat menunggu tindakan pengguna. Minta izin satu kali jika perlu membuka sesi baru, lalu pertahankan koneksi tersebut selama pekerjaan berlangsung.
